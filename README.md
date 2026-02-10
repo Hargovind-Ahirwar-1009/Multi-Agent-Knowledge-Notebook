@@ -150,7 +150,7 @@ multi-agent-knowledge-notebook/
 ### Setup
 
 ```bash
-git clone https://github.com/your-username/MultiAgentKnowledgeNotebook.git
+git clone https://github.com/Hargovind-Ahirwar-1009/Multi-Agent-Knowledge-Notebook.git
 cd MultiAgentKnowledgeNotebook
 pip install -r requirements.txt
 ```
